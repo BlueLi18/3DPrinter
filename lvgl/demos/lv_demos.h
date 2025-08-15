@@ -15,6 +15,8 @@ extern "C" {
  *********************/
 #include "../lvgl.h"
 
+#include "ad5m_pro/lv_mainwindow.h"
+
 #if LV_USE_DEMO_WIDGETS
 #include "widgets/lv_demo_widgets.h"
 #endif
